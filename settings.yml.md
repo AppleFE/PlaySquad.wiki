@@ -5,9 +5,11 @@
 위젯 URL 란에서 https://playsquad.gg/broadcast?token=<TOKEN> 형식으로 된 토큰값을 token: 란에 입력합니다.<br>
 ※ token이 유출되지 않도록 주의 부탁드립니다.<br>
 
-### streamer: 방송을 하고 있는 방송인의 마인크래프트 닉네임을 입력합니다. ex. Angrihyung<br>
+### streamer: <br>
+방송을 하고 있는 방송인의 마인크래프트 닉네임을 입력합니다. ex. Angrihyung<br>
 
-### whitelist: 인게임 플레이어들 중 해당 시스템에 간섭받지 않는 플레이어들 목록입니다. (ex. 관리자들)<br>
+### whitelist: <br>
+인게임 플레이어들 중 해당 시스템에 간섭받지 않는 플레이어들 목록입니다. (ex. 관리자들)<br>
 
 ### donation_settings:<br>
 이 섹션에서는 두 가지 방법으로 key를 설정할 수 있습니다.<br>
